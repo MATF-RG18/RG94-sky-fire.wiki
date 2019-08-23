@@ -1,0 +1,1 @@
+Postavljena je kamera, kompletirana je "model-projection-view" matrica.
