@@ -1,0 +1,1 @@
+Postavljen prozor i prazna scena, postavljen naslov projekta.
