@@ -1,0 +1,1 @@
+Ucitan je i postavljen objekat aviona, preuzet sa sajta [Sketchfab](https://sketchfab.com/feed).
